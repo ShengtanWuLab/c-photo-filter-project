@@ -1,0 +1,9 @@
+照片读写示例运行说明
+
+将 photo_starter.c、stb_image.h、stb_image_write.h 和 sample.jpg 放在同一文件夹中。
+使用 Dev-C++ 打开 photo_starter.c，编译后运行。
+程序读取 sample.jpg，将同一张图片保存为 starter_copy.png。
+input 和 output 分别指定输入、输出文件名或路径，可在代码中修改。
+这份程序演示图像库调用，不包含滤镜答案。
+
+完整项目完成后，可以 photo_filter.c 为源文件名编译，具体参见实验说明书。
